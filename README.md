@@ -47,10 +47,12 @@ I build complete products, from the database and API to the interface people act
 | Project | What it is | Built with |
 |---|---|---|
 | **Hello Sequoia** | Platform for an online language school: class booking, student dashboard, admin panel and a native desktop client | PHP, MySQL, JavaScript, C++ / Qt |
+| **Online Biology School (sabiologijom)** | Platform for Mirjana's online biology classes, in Serbian: booking calendar, Zoom classroom, student dashboard with progress, homework and class recordings, Google sign-in and an admin panel | PHP, MySQL, JavaScript, Zoom integration |
+| **[Stari Gurman](https://starigurman.rs)** | Website for a Belgrade home-cooking restaurant: full menu, prices and delivery info | PHP, JavaScript, CSS |
+| **[Imperial Bar & Lounge](https://imperialsplit.hr)** | Website for a champagne bar in Split, Croatia | PHP, JavaScript, CSS |
+| **[Le Plo Du Chene](https://leploduchene.com)** | Website for a French wine estate in Saint-Chinian: the estate's story and terroir, its wines and a wine consulting service | HTML, CSS, JavaScript |
 | **PawChart** | Pet-care app with an API, JWT authentication, scheduled jobs and e-mail notifications | PHP, MySQL, JWT |
 | **NexGear store** | Full e-commerce shop with session cart, checkout and a Three.js 3D product viewer | PHP, MySQL, Three.js |
-| **[Stari Gurman](https://starigurman.rs)** | Website for a Belgrade home-cooking restaurant: full menu, prices and delivery info | PHP, JavaScript, CSS |
-| **Imperial Bar & Lounge** | Website for a champagne bar in Split, Croatia | PHP, JavaScript, CSS |
 | **Immersive landing pages** | Experimental landing pages with 3D scenes and scroll animation | Next.js, React Three Fiber, GSAP, Framer Motion |
 | **UI store** | Storefront with authentication and a database layer | Next.js, Prisma, TypeScript |
 
