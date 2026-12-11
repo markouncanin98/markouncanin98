@@ -14,7 +14,8 @@ I build complete products, from the database and API to the interface people act
 |---|---|
 | 🧩 **Back end** | PHP, Python and C#; MySQL and Prisma; REST APIs, JWT authentication, booking systems, admin panels, shops, scheduled jobs and mail flows |
 | 💻 **Front end** | Semantic HTML, modern CSS, JavaScript, TypeScript, React / Next.js, responsive and accessible interfaces |
-| 🖥️ **Desktop & tools** | Python applications and a native C++ / Qt client that talks to a PHP/MySQL backend |
+| 🤖 **Python apps** | Image processing, speech-to-text and video automation, and apps that people use every day |
+| 🖥️ **Desktop** | Python applications and a native C++ / Qt client that talks to a PHP/MySQL backend |
 | ✨ **Motion & 3D** | GSAP, Framer Motion and Three.js for interactive, immersive pages |
 | 🚀 **Delivery** | Git, hosting and deployment, HTTPS, performance, SEO basics and a design eye from day one |
 
@@ -30,24 +31,30 @@ I build complete products, from the database and API to the interface people act
 
 **Back end, data and tools**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-## Selected work
+## Applications
+
+| App | What it does | Built with |
+|---|---|---|
+| **Smart Maps** | Combines the strengths of three navigation apps in one map: Yandex Navi for local knowledge of the city, Apple Maps for clean, accurate routes and design, and Waze for live community reports | Python, HTML, JavaScript |
+| **DoseBell** | Helps people organise their medication and remember when to take it: flexible schedules, reminders and a clear view of the next dose | HTML, CSS, JavaScript |
+| **Image enhancer** | Removes backgrounds automatically, enhances image quality and converts between image formats | Python |
+| **Shorts & Captions Studio** | Cuts long videos into short vertical clips and transcribes the speech into captions automatically. A built-in editor lets you correct the text and burn the captions into the final video | Python, speech recognition (Whisper), FFmpeg, HTML / JavaScript editor |
+
+## Websites and platforms
 
 | Project | What it is | Built with |
 |---|---|---|
 | **Hello Sequoia** | Platform for an online language school: class booking, student dashboard, admin panel and a native desktop client | PHP, MySQL, JavaScript, C++ / Qt |
 | **PawChart** | Pet-care app with an API, JWT authentication, scheduled jobs and e-mail notifications | PHP, MySQL, JWT |
 | **NexGear store** | Full e-commerce shop with session cart, checkout and a Three.js 3D product viewer | PHP, MySQL, Three.js |
-| **Image editor** | Desktop application for editing images | Python |
-| **Map merger** | Desktop application that merges maps into one | Python |
-| **Medication reminder** | Application that reminds you when to take your medication | Python |
 | **[Stari Gurman](https://starigurman.rs)** | Website for a Belgrade home-cooking restaurant: full menu, prices and delivery info | PHP, JavaScript, CSS |
 | **Imperial Bar & Lounge** | Website for a champagne bar in Split, Croatia | PHP, JavaScript, CSS |
 | **Immersive landing pages** | Experimental landing pages with 3D scenes and scroll animation | Next.js, React Three Fiber, GSAP, Framer Motion |
 | **UI store** | Storefront with authentication and a database layer | Next.js, Prisma, TypeScript |
 
-More case studies at **[bykonstdesign.com](https://bykonstdesign.com)**.
+More case studies at **[bykonstdesign.com](https://bykonstdesign.com)**. Client source code is private; I'm happy to walk through the architecture and code in an interview.
 
 ## How I work
 
